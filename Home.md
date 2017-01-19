@@ -12,7 +12,7 @@ Tämä on harjoitustyön etusivu
 
 ### Tiedot
 
-* Nimimerkki
+* K2132
 * Versionumero X.Y.Z
 * [Linkki vaatimusmäärittelyyn](Vaatimusmaarittely)
 
