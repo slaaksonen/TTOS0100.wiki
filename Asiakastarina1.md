@@ -1,7 +1,7 @@
 # Asiakastarina 1
 
 
-![](http://clipartix.com/wp-content/uploads/2016/04/People-clip-art-0-family-of-people-clipart-free-clip-art-2.png)
+![](https://s-media-cache-ak0.pinimg.com/736x/8b/4a/6a/8b4a6ac8f548481720366e918ad4d471.jpg)
 
   * Karo Saharinen
   * Opettaja JAMK:ssa. 
