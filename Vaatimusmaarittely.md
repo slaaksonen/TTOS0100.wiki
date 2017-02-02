@@ -5,7 +5,7 @@
 
 * [Asiakastarina](Vaatimusmaarittely#asiakastarina)
 * [Sidosryhmät ja profiilikuvaukset](Vaatimusmaarittely#sidosryhm%C3%A4t-stakeholders-ja-profiilikuvaukset-profile-descriptions)
-* [Sidosryhmäkuva]()
+* [Sidosryhmäkuva](Vaatimusmaarittely#sidosryhm%C3%A4kuva-stakeholder-map)
 * [Asiakaspolku]()
 * [Yleinen käyttötapaus]()
 * [Yleiset toiminnalliset vaatimukset]()
