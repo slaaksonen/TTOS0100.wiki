@@ -20,7 +20,6 @@
 ## Johdatus
 
 
-
 ### Palvelukuvaus
  
 
@@ -52,7 +51,6 @@
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
 
-
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
 | GENREQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
@@ -60,7 +58,6 @@
 | GENREQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 | GENREQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 | GENREQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-
 
 
 ## Yleiset käyttötapaukset (General Use Cases)
@@ -86,9 +83,7 @@
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
 
-
 ### Suorituskyky? (Performance)
-
 
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
@@ -109,7 +104,6 @@
 ### Tietoturva?
 
 
-
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
 | REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
@@ -121,7 +115,6 @@
 
 ### Käytettävyys
 
-
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
 | REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
@@ -132,11 +125,6 @@
 
 
 ## Palvelu MockUp-prototyyppi
-
-
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
 
 ![](https://openclipart.org/image/800px/svg_to_png/236916/1452485143.png&disposition=attachment)
 
@@ -211,10 +199,7 @@ ER-kaavio
   * Riski -> Testaustarve
   * Vaatimus -> Testaustarve
 
-
-
 ### Dokumentit, standardit ja lähteet
-
 
 *Lähteet*
 
