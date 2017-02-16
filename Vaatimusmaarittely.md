@@ -123,7 +123,7 @@
 
 ## Palvelu MockUp-prototyyppi
 
-![](https://openclipart.org/image/800px/svg_to_png/236916/1452485143.png&disposition=attachment)
+![](https://ninjamock.com/s/NR89H)
 
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
