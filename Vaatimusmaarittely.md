@@ -123,7 +123,7 @@
 
 ## Palvelu MockUp-prototyyppi
 
-![](https://ninjamock.com/s/NR89H)
+![https://ninjamock.com/s/NR89H](http://i2.aijaa.com/b/00860/14335313.jpg)
 
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
