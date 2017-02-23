@@ -42,8 +42,9 @@ Minä (Sebastian Laaksonen)
 
 ## Asiakastarina
 
-* [Karo Saharinen](Asiakastarina1)
-* [Matti Opiskelija](Asiakastarina2)
+[Karo Saharinen](Asiakastarina1)
+
+[Matti Opiskelija](Asiakastarina2)
 
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
