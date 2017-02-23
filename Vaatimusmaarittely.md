@@ -21,13 +21,24 @@
 
 
 ### Palvelukuvaus
- 
+
+Tarkoitus on suunnitella Jyväskylän ammattikorkeakoululle opinnäytetyön arviointia varten sovellus, joka mahdollistaa jokaiselle koulutusyksikölle yhteisen sovelluksen. 
+
+Sovelluksen tulisi mahdollistaa seuraavia asioita:
+
+- Kirjata opinnäytetyöhön osallistujat
+- Toimittaa opiskelijalle kommentit joita arvioijat antaa
+- Pyytää vastaavia ihmisiä arvioimaan työn ja laskea niille painotetun keskiarvon
+
+Sovellukseen on hyvä rakentaa jokin kirjautumismenetelmä mahdollisien väärinkäytösten vuoksi.
 
 ### Vaatimusmäärittelytyön tilaaja
 
+Karo Saharinen
 
 ### Vaatimusmäärittelyn toimittaja
 
+Minä (Sebastian Laaksonen)
 
 ## Asiakastarina
 
