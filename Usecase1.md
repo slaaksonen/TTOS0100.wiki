@@ -2,8 +2,9 @@
 
 1. Ohjaaja (Tähän linkki ohjaajaan) lisää uuden opinnäytetyön järjestelmään.
 
-###Laatija	Sebastian
+###Laatija	
 
+  * Sebastian
   * Päiväys / Versio	06.03.2017 0.1
   * Opinnäytetyön luominen
 	
