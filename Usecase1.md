@@ -1,6 +1,6 @@
 ## Opinnäytetyön luominen
 
-1. Ohjaaja (Tähän linkki ohjaajaan) lisää uuden opinnäytetyön järjestelmään.
+1. Ohjaaja [Mikko Opettaja](Profiili4) lisää uuden opinnäytetyön järjestelmään.
 
 ###Laatija	
 
