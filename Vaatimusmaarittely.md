@@ -118,7 +118,11 @@ Työnantaja:
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
-
+| Id | Vaatimuksen kuvaus |
+|:-:|:-:|
+| NREQ001 | Yleisten selaimien yhteensopivuus |
+| NREQ002 | Kielivaihtoehdot suomi, ruotsi ja englanti |
+| NREQ003 | Yhtäaikaisia käyttäjiä n. 100 kerrallaan |
 
 ### Suorituskyky? (Performance)
 
