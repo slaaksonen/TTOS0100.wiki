@@ -110,10 +110,10 @@ Työnantaja:
 
 | Id | Vaatimuksen kuvaus |
 |:-:|:-:|
-| REQ001 | Opiskelijanumerolla haku
-| REQ002 | Kun tietoja lisätään näytölle kuittaus
-| REQ003 | Ulkopuolisilla ei asiaa järjestelmään
-| REQ004 | Arvioinnista lähetetään kuittaus arvioijan sähköpostiin
+| REQ001 | Opiskelijanumerolla haku |
+| REQ002 | Kun tietoja lisätään näytölle kuittaus |
+| REQ003 | Ulkopuolisilla ei asiaa järjestelmään |
+| REQ004 | Arvioinnista lähetetään kuittaus arvioijan sähköpostiin |
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
