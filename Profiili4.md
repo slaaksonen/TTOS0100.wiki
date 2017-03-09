@@ -1,4 +1,4 @@
-Profiili 4
+# Mikko Opettaja
 
 Mikko Opettaja on JAMK:n opiskelija, hänen päätöiminen työ on IT:n puolella jossa hän opettaa tulevia insinöörejä
 
