@@ -46,8 +46,7 @@ Minä (Sebastian Laaksonen)
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
-Tuotteen tilaaja:
-
+Asiakas:
 
 [Karo Saharinen](Profiili1)
 
@@ -67,6 +66,12 @@ Ohjaajat:
 [Mikko Opettaja](Profiili4)
 
 [Janne Meikäläinen](Profiili5)
+
+
+Työnantaja:
+
+[Jaska Työnantaja](Profiili6)
+
 
 ## Sidosryhmäkuva (Stakeholder map)
 
