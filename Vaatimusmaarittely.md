@@ -46,6 +46,26 @@ Minä (Sebastian Laaksonen)
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
+Tuotteen tilaaja:
+
+
+![Karo Saharinen](Profiili1)
+
+
+Opinnäytetyön tekijä:
+
+![Matti Opiskelija](Profiili2)
+
+Vertaisarviointi:
+
+
+![Matti Meikäläinen](Profiili3)
+
+Ohjaajat:
+
+
+![Mikko Opettaja](Profiili4)
+![Janne Meikäläinen](Profiili5)
 
 ## Sidosryhmäkuva (Stakeholder map)
 
