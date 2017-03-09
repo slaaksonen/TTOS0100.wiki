@@ -49,23 +49,24 @@ Minä (Sebastian Laaksonen)
 Tuotteen tilaaja:
 
 
-![Karo Saharinen](Profiili1)
+[Karo Saharinen](Profiili1)
 
 
 Opinnäytetyön tekijä:
 
-![Matti Opiskelija](Profiili2)
+[Matti Opiskelija](Profiili2)
 
 Vertaisarviointi:
 
 
-![Matti Meikäläinen](Profiili3)
+[Matti Meikäläinen](Profiili3)
 
 Ohjaajat:
 
 
-![Mikko Opettaja](Profiili4)
-![Janne Meikäläinen](Profiili5)
+[Mikko Opettaja](Profiili4)
+
+[Janne Meikäläinen](Profiili5)
 
 ## Sidosryhmäkuva (Stakeholder map)
 
