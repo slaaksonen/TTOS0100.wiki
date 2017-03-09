@@ -6,4 +6,4 @@ Kun Matti alkaa saamaan työnsä valmiiksi hän ilmoittaa siitä ohjaaja 1:lle, 
 
 Tämän jälkeen työ arvioidaan viimeisessä palaverissa ja opinnäytetyö on valmis.
 
-![http://i.imgur.com/IDwaWWQ.png]
+!()[http://i.imgur.com/IDwaWWQ.png]
