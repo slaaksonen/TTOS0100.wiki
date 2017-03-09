@@ -108,16 +108,16 @@ Työnantaja:
 
 
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| Id | Vaatimuksen kuvaus |
+|:-:|:-:|
+| REQ001 | Opiskelijanumerolla haku
+| REQ002 | Kun tietoja lisätään näytölle kuittaus
+| REQ003 | Ulkopuolisilla ei asiaa järjestelmään
+| REQ004 | Arvioinnista lähetetään kuittaus arvioijan sähköpostiin
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
+
 
 
 ### Suorituskyky? (Performance)
