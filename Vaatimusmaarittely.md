@@ -42,7 +42,9 @@ Minä (Sebastian Laaksonen)
 
 ## Asiakastarina
 
+Linkki ensimmäiseen asiakastarinaan
 
+[Asiakastarina - Opinnäytetyön teko](Asiakastarina1)
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
