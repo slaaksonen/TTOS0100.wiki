@@ -8,7 +8,7 @@
   * Päiväys / Versio	06.03.2017 0.1
   * Opinnäytetyön luominen
 	
-### Käyttäjäroolit	Kuvataan käyttötapauksen käyttäjäroolit	Roolin oikeudet
+### Käyttäjäroolit
 
   * rooli 1	1. Ohjaaja	Kaikki oikeudet
   * rooli 2	Opiskelija	Luku- ja kirjoitusoikeudet
