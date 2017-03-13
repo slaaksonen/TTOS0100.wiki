@@ -155,11 +155,22 @@ Työnantaja:
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 
 
-| Ominaisuus | Prioriteetti | Muuta |
+| Ominaisuus | Prioriteetti | 
 | :-: | :-: | :-: |
-| [Arviointisivusto](Ominaisuuskuvaus1) | Korkea | |
-| [Ominaisuus 2](Ominaisuuskuvaus1) | Korkea | |
-| [Ominaisuus 3](Ominaisuuskuvaus1) | Korkea | |
+| [Arviointisivusto](Ominaisuuskuvaus1) | Korkea |
+| [Ominaisuus 2](Ominaisuuskuvaus1) | Korkea |
+| [Ominaisuus 3](Ominaisuuskuvaus1) | Korkea |
+
+### Testitapaukset
+
+| Testi| Testin lähde| Kuka vastaa |
+| :-: | :-: | :-: |
+| [Testitapaus1](Testitapaus1) | Use Case 1| |
+| [Testitapaus2](Testitapaus2) | Use Case 1| |
+| [Testitapaus3](Testitapaus3) | Use Case 1| |
+| [Testitapaus4](Testitapaus4) | Use Case 1| |
+| [Testitapaus5](Testitapaus5) | Use Case 1| |
+
 
 
 ### Dokumentit, standardit ja lähteet
