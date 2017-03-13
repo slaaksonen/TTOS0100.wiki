@@ -112,8 +112,14 @@ Työnantaja:
 |:-:|:-:|
 | REQ001 | Opiskelijanumerolla haku |
 | REQ002 | Kun tietoja lisätään näytölle kuittaus |
-| REQ003 | Ulkopuolisilla ei asiaa järjestelmään |
-| REQ004 | Arvioinnista lähetetään kuittaus arvioijan sähköpostiin |
+| REQ003 | Kuin tietoja muokataan näytölle kuittaus |
+| REQ004 | Kirjautuminen JAMK:n tunnuksilla |
+| REQ005 | Arvioinnista lähetetään kuittaus arvioijan sähköpostiin |
+| REQ006 | Tietojen lisäämisen jälkeen arviointisivu luodaan |
+| REQ007 | Jos salasana kirjoitetaan monta kertaa väärin niin ylläpidolle sähköposti |
+| REQ008 | Salasana 10 kertaa väärin, pakotetaan salasanan vaihto |
+| REQ009 | JAMK:n ulkopuolisilla tunnuksilla kirjautuminen ei mahdollista |
+| REQ010 | Kommenttien lisäämisestä lähtee opiskelijalle sähköposti | 
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
@@ -123,6 +129,8 @@ Työnantaja:
 | NREQ001 | Yleisten selaimien yhteensopivuus |
 | NREQ002 | Kielivaihtoehdot suomi, ruotsi ja englanti |
 | NREQ003 | Yhtäaikaisia käyttäjiä n. 100 kerrallaan |
+| NREQ004 | Mahdolliset ylläpitotyöt eivät saa katkaista arviointia |
+| NREQ005 | Mahdollisuus käyttää tabletilla ja matkapuhelimella |
 
 ### Suorituskyky? (Performance)
 
