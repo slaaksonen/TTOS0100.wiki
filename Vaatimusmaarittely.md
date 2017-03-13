@@ -107,6 +107,8 @@ Työnantaja:
 
 [Opinnäytetyön luominen](Usecase1)
 
+[Opinnäytetyön itsearviointi](Usecase2)
+
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
 
