@@ -38,11 +38,11 @@ Opinnäytetyölle on luotu pohja ja kaikkien työhön liittyvien henkilöiden ti
 
 ### Muut vaatimukset 
 
-v1 - Tiedon haku ei saa kestää yli 5 sekuntia.
+REQ006	Tietojen lisäämisen jälkeen arviointisivu luodaan
 
-### Käyttötiheys	Kuvataan, kuinka usein käyttötapausta suoritetaan..
+### Käyttötiheys
 
-Lisäyksiä tehdään pari sataa kappaletta kuukaudessa
+Lisäyksiä tehdään noin sata kuukaudessa
 
 # Lähde
 
