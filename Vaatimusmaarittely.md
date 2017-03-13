@@ -126,28 +126,24 @@ Työnantaja:
 | NREQ004 | Mahdolliset ylläpitotyöt eivät saa katkaista arviointia |
 | NREQ005 | Mahdollisuus käyttää tabletilla ja matkapuhelimella |
 
-### Suorituskyky? (Performance)
+### Suorituskykyvaatimukset (Performance Requirements)
 
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+| Id | Vaatimuksen kuvaus |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
+| PE001 | Tietojen haku 5s kuluessa kun niitä haetaan opiskelijanumerolla [(käyttötapaus1)](Usecase1) | 
+| PE002 | Arviointisivuston luominen kestää alle 5 sekuntia |
 
 
-### Tietoturva?
+
+### Tietoturvavaatimukset (Data Security Requirements)
 
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+| Id | Vaatimuksen kuvaus |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-
+| DS001 | Vain työhön kuuluvat voivat nähdä työn |
+| DS002 | Salattu yhteys |
+| DS003 | Käyttäjän uloskirjaaminen jos mitään ei ole tehty 20 minuuttiin [(käyttötapaus2)](Usecase2)
 
 
 
