@@ -1,65 +1,44 @@
-## KÄYTTÖTAPAUKSEN NIMI esim. Asiakastietojen muutos
+## Opiskelijan itsearviointi
 
-Yleiskuvaus	Kuvataan lyhyesti mikä on käyttötapauksen tarkoitus/ tehtävä. 
-Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
+[Matti Opiskelija](Profiili2) on saanut työn valmiiksi ja hänen on aika jättää oma arvionsa työstään.
 
-## Kuva
+### Laatija
 
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Edit_an_article.svg/261px-Edit_an_article.svg.png)
+  * Sebastian
+  * Päiväys / Versio	06.03.2017 0.1
+  * Opinnäytetyön luominen
 
-Alkuperäinen lähde: wikipedia.org
+### Käyttäjäroolit
 
-###Laatija	Kirjataan laatijan nimi.
+  * rooli 1	1. [Opiskelija](Profiili2)  Luku- ja kirjoitusoikeudet
 
-  * Päiväys / Versio	Kirjataan laatimispäivä ja versio.
-  * Prosessi	Kuvataan mihin prosessiin käyttötapaus kuuluu.
-  * Esim. Asiakastietojen käsittelyprosessi.
-	
-### Käyttäjäroolit	Kuvataan käyttötapauksen käyttäjäroolit	Roolin oikeudet
+### Esitiedot / ehdot
 
-  * rooli 1	esim. käsittelijä	Luku- ja kirjoitusoikeudet
-  * rooli 2	esim. toinen järjestelmä	Luku- ja kirjoitusoikeudet
-  * rooli 3	esim. pääkäyttäjä	Kaikki oikeudet
-
-### Esitiedot/ehdot	
-
-  * Kuvataan käyttötapauksen esiehdot, kuten esim. mitä järjestelmä tietää, mitä tietoja järjestelmä tarvitsee, mitä pitää olla tehtynä, mitä käyttötapaus olettaa, missä tilassa järjestelmä on, jotta käyttötapaus voidaan suorittaa. 	
-  * Esim. Käsittelijä on kirjautunut järjestelmään omilla tunnuksillaan. Käsittelijä on syöttänyt asiakasnumeron järjestelmään. Järjestelmä on hakenut asiakkaan tiedot asiakastietokannasta ja avannut ne käsittelijälle.
+  * Työ on valmistumassa jonka takia Matin tulee jättää oma arvionsa työstään. 1.ohjaaja on käynyt avaamassa     mahdollisuuden omaan arviointiin.
 
 ### Käyttötapauksen kuvaus
 
-  * 1	Esim. Käsittelijä syöttää ja tallentaa asiakkaan uudet osoitetiedot järjestelmään.
-  * 2	Esim. Järjestelmä tarkistaa osoitetietojen oikeellisuuden (muodollinen tarkistus).
-  * 3	Esim.Järjestelmä hakee yleisrekisterijärjestelmästä (esim VTJ) asiakkaan osoitetiedot. Järjestelmä vertailee osoitetietoja.
-(P1)
-  * 4	Esim. Järjestelmä tallentaa hyväksytyt osoitetiedot kantaan ja ilmoittaa käyttäjälle tietojen tallennuksen onnistumisesta.
-  * 5	
+  1. Matti saa viestin arviointityökalusta
+  2. Matti kirjautuu JAMK:n tunnuksilla työkaluun josta hän löytää työnsä (P1)
+  3. Hän kirjaa arvosanat jokaiseen kohtaan
+  4. Lopuksi Matti tallentaa työn josta ohjaaja saa sähköpostin (P2)
 
 ### Poikkeukset
- 
-   * P1	
 
-Esim. P1 Järjestelmä ilmoittaa käyttäjälle, että tiedoissa on eroja. Järjestelmä näyttää käyttäjän syöttämät ja yleisrekisterijärjestelmästä saadut tiedot rinnakkain käsittelijän ruudulla.
-HUOM! Poikkeukset numeroidaan ja kukin sijoitetaan omaan ”lokeroon” ”, jotta niihin voidaan viitata tekstikuvauksesta.(Esim. P1) 
-Poikkeukseen kirjoitetaan vain poikkeus, ei tilannetta/käsittelysääntöä, joka johtaa poikkeukseen, ne on kirjoitettu tekstikuvaukseen tai tarvittaessa käsittelysääntöön. 
+  * P1 Kirjautuminen ei toimi
+  * P2 Tallennus epäonnistuu yhteyden vuoksi
 
-Oletusarvoisesti käyttötapauksen suoritus keskeytyy poikkeukseen. Jos ei, siitä on mainittava.
+### Lopputulos
 
-  * P2	
-	
-### Lopputulos	
+Työ on arvioitu Matin osalta.
 
-Kuvataan mikä on käyttötapauksen lopputulos. Esim. Asiakkaan tietoja on päivitetty. Tiedot on tallennettu tietokantaan. Asiakkaalle on lähetetty vahvistus tietojen päivittämisestä.
-Muut vaatimukset v1	Kuvataan mitä muita vaatimuksia käyttötapaukselle asetetaan toiminnallisten vaatimusten lisäksi.
-Esim. Asiakastietojen haku perustietorekisteristä ei saa kestää yli 25sek.
-v2	
-v3	
+### Muut vaatimukset
 
-### Käyttötiheys	Kuvataan, kuinka usein käyttötapausta suoritetaan..
+REQ004	Kirjautuminen JAMK:n tunnuksilla
 
-Esim. Muutoksia tehdään n.100/päivässä
+NREQ004	Mahdolliset ylläpitotyöt eivät saa katkaista arviointia
 
-### Muuta	Kuvataan muita käyttötapaukseen liittyviä oleellisia tietoja, kuten avoimia asioita, viittauksia käytettäviin koodistoihin jne.
+NREQ001	Yleisten selaimien yhteensopivuus
 
 
 
