@@ -19,6 +19,9 @@
 
 ## Johdatus
 
+Kyseessä on Jyväskylän ammattikorkeakoululle tehtävän opinnäytetyön arviomistyökalun vaatimusmäärittely. Vaatimusmäärittelyn on tarkoitus tuoda esille eri sidosryhmät sekä käyttäjäprofiilit. Näiden lisäksi määrittelyssä käydään läpi myös kaksi käyttötapausta.
+
+Määrittelystä käy ilmi myös vaaditut ominaisuudet joita tuotteen tulisi pystyä toteuttamaan.
 
 ### Palvelukuvaus
 
