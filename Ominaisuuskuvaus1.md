@@ -39,7 +39,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 | Testi  | Testin lähde  | Kuka vastaa  |
 |:-: | :-:|:-:|
 | [Testitapaus 1](Usecase1)  | Use Case 1  |  |
-| [Testitapaus 2](Usecase2)  |  |  
+| [Testitapaus 2](Usecase2)  | Use Case 2  |  |  
 
 
 
