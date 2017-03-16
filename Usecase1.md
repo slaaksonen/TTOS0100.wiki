@@ -2,7 +2,7 @@
 
 1. Ohjaaja [Mikko Opettaja](Profiili4) lisää uuden opinnäytetyön järjestelmään.
 
-###Laatija	
+### Laatija	
 
   * Sebastian
   * Päiväys / Versio	06.03.2017 0.1
