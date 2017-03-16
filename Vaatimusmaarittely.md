@@ -156,7 +156,7 @@ Työnantaja:
 | Ominaisuus | Prioriteetti |
 | :-: | :-: |
 | [Arviointisivusto](Ominaisuuskuvaus1) | Korkea |
-| [Ominaisuus 2](Ominaisuuskuvaus2) | Korkea |
+| [Kielen valinta](Ominaisuuskuvaus2) | Matala |
 | [Ominaisuus 3](Ominaisuuskuvaus3) | Korkea |
 
 ### Testitapaukset
