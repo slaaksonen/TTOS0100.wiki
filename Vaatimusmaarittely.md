@@ -130,7 +130,7 @@ Työnantaja:
 
 
 | Id | Vaatimuksen kuvaus |
-|:-:|:-:|:-:|:-:|
+|:-:|:-:|
 | PE001 | Tietojen haku 5s kuluessa kun niitä haetaan opiskelijanumerolla [(käyttötapaus1)](Usecase1) | 
 | PE002 | Arviointisivuston luominen kestää alle 5 sekuntia |
 
@@ -155,8 +155,8 @@ Työnantaja:
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 
 
-| Ominaisuus | Prioriteetti | 
-| :-: | :-: | :-: |
+| Ominaisuus | Prioriteetti |
+| :-: | :-: |
 | [Arviointisivusto](Ominaisuuskuvaus1) | Korkea |
 | [Ominaisuus 2](Ominaisuuskuvaus1) | Korkea |
 | [Ominaisuus 3](Ominaisuuskuvaus1) | Korkea |
