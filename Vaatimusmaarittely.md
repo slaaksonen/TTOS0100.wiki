@@ -140,7 +140,7 @@ Työnantaja:
 
 
 | Id | Vaatimuksen kuvaus |
-|:-:|:-:|:-:|:-:|
+|:-:|:-:|
 | DS001 | Vain työhön kuuluvat voivat nähdä työn |
 | DS002 | Salattu yhteys |
 | DS003 | Käyttäjän uloskirjaaminen jos mitään ei ole tehty 20 minuuttiin [(käyttötapaus2)](Usecase2)
