@@ -163,7 +163,7 @@ Työnantaja:
 
 | Testi| Testin lähde| Kuka vastaa |
 | :-: | :-: | :-: |
-| [Testitapaus1](Testitapaus1) | Use Case 1| |
+| [Kielen vaihtaminen](Testitapaus1) | Use Case 1| |
 | [Testitapaus2](Testitapaus2) | Use Case 1| |
 | [Testitapaus3](Testitapaus3) | Use Case 1| |
 | [Testitapaus4](Testitapaus4) | Use Case 1| |
