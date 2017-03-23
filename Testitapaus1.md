@@ -3,8 +3,11 @@
 Testitapaus ID : TC001
 
 Testitapauksen suunnittelija: Sebastian
+
 Testitapauksen hyväksyjä: Sebastian
+
 Luontipvm : 23.03.2017
+
 Päivityshistoria
 
 versio 0.1 - 16.3.2017 - Sebastian- testitapauksen luonti
@@ -19,6 +22,7 @@ Vaihtuuko arviointisivuston kieli onnistuneesti, kun lokalisaatiota muutetaan.
 Testi on suunniteltu seuraavan ominaisuuden ja sen vaatimuksen pohjalta:
 
 [Lokalisaatio](Ominaisuuskuvaus2)
+
 Vaatimus NREQ002 - Kielivaihtoehtoina suomi, englanti, ruotsi
 
 
