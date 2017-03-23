@@ -49,4 +49,5 @@ Kieli muuttuu valinnan mukaan.
 ## Testin "tuomio"/tulos (Pass/Fail Criteria):
 
 PASS: Kaikki materiaali ja tekstit ovat halutulla kielellä.
+
 FAIL: Osa materiaalista tai teksteistä on eri kielellä.
