@@ -157,7 +157,7 @@ Työnantaja:
 | :-: | :-: |
 | [Arviointisivusto](Ominaisuuskuvaus1) | Korkea |
 | [Kielen valinta](Ominaisuuskuvaus2) | Matala |
-| [Ominaisuus 3](Ominaisuuskuvaus3) | Korkea |
+| [Keskiarvon laskeminen](Ominaisuuskuvaus3) | Korkea |
 
 ### Testitapaukset
 
