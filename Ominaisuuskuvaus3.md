@@ -6,8 +6,8 @@
 Ohjelman tulee laskea keskiarvo kaikkien annettujen arvioiden perusteella. Arvion voivat jättää seuraavat henkilöt:
 
 * Opiskelija
-* 1. Ohjaaja
-* 2. Ohjaaja
+* 1 . Ohjaaja
+* 2 . Ohjaaja
 * Vertaisarvioija
 * Työn tilaaja
 
