@@ -1,6 +1,6 @@
 # Lokalisaation vaihtaminen
 
-  * Testitapaus ID : TC001
+## Testitapaus ID : TC001
 
   * Testitapauksen suunnittelija: Sebastian
 
@@ -8,7 +8,7 @@
 
 Luontipvm : 23.03.2017
 
-Päivityshistoria
+## Päivityshistoria
 
 versio 0.1 - 16.3.2017 - Sebastian- testitapauksen luonti
 
