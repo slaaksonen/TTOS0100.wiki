@@ -1,10 +1,10 @@
 # Lokalisaation vaihtaminen
 
-Testitapaus ID : TC001
+  * Testitapaus ID : TC001
 
-Testitapauksen suunnittelija: Sebastian
+  * Testitapauksen suunnittelija: Sebastian
 
-Testitapauksen hyväksyjä: Sebastian
+  * Testitapauksen hyväksyjä: Sebastian
 
 Luontipvm : 23.03.2017
 
