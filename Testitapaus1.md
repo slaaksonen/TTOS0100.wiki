@@ -18,7 +18,7 @@ Vaihtuuko arviointisivuston kieli onnistuneesti, kun lokalisaatiota muutetaan.
 
 Testi on suunniteltu seuraavan ominaisuuden ja sen vaatimuksen pohjalta:
 
-![Lokalisaatio](Ominaisuuskuvaus2)
+[Lokalisaatio](Ominaisuuskuvaus2)
 Vaatimus NREQ002 - Kielivaihtoehtoina suomi, englanti, ruotsi
 
 
