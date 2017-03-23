@@ -34,10 +34,10 @@ Sivustosta pitää olla myös englannin- sekä ruotsinkieliset versiot.
 
 | Askel | Mitä tehdään | Odotettu tulos
 |:-:|:-:|:-:|
-| 1. | Kirjaudutaan arviointisivustolle | Kirjaudutaan sivustolle
-| 2. | Vaihdetaan kieliasetusta: SWE | Sivuston kaikki materiaali on nyt ruotsiksi
-| 3. | Vaihdetaan kieliasetusta: ENG | Sivuston kaikki materiaali on nyt englanniksi
-| 4. | Vaihdetaan kieliasetusta: FIN |Sivuston kaikki materiaali on nyt suomeksi
+|1.|Kirjaudutaan arviointisivustolle|Kirjaudutaan sivustolle
+|2.|Vaihdetaan kieliasetusta: SWE|Sivuston kaikki materiaali on nyt ruotsiksi
+|3.|Vaihdetaan kieliasetusta: ENG|Sivuston kaikki materiaali on nyt englanniksi
+|4.|Vaihdetaan kieliasetusta: FIN|Sivuston kaikki materiaali on nyt suomeksi
 
 ## Huomioitava testin aikana
 
