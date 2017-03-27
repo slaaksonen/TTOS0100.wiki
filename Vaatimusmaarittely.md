@@ -168,9 +168,9 @@ Työnantaja:
 
 | Testi| Testin lähde| Kuka vastaa |
 | :-: | :-: | :-: |
-| [Kielen vaihtaminen](Testitapaus1) | Ominaisuuskuvaus 3| |
-| [Eri selainten yhteensopivuus](Testitapaus2) | Ominaisuuskuvaus 1| |
-| [Oikean keskiarvon laskeminen](Testitapaus3) | Ominaisuuskuvaus 3| |
+| [Kielen vaihtaminen](Testitapaus1) | [Arviointisivusto](Ominaisuuskuvaus 1)| |
+| [Eri selainten yhteensopivuus](Testitapaus2) | [Arviointisivstuo](Ominaisuuskuvaus 1)| |
+| [Oikean keskiarvon laskeminen](Testitapaus3) | [Keskiarvon laskeminen](Ominaisuuskuvaus 3)| |
 | [Testitapaus4](Testitapaus4) | Use Case 1| |
 | [Testitapaus5](Testitapaus5) | Use Case 1| |
 
