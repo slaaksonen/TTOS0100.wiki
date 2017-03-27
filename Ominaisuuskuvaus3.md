@@ -29,8 +29,7 @@ Arviointisivusto on jokaiselle samanlainen.
 
 | Testi  | Testin lähde  | Kuka vastaa  |
 |:-: | :-:|:-:|
-| [Testitapaus 1](Usecase1)  | Use Case 1  |  |
-| [Testitapaus 2](Usecase2)  | Use Case 2  |  |  
+| [Oikean keskiarvon laskeminen](Testitapaus3) | [Keskiarvon laskeminen](Ominaisuuskuvaus3)| | 
 
 
 
