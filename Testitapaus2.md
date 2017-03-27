@@ -1,6 +1,6 @@
 # Eri selainten yhteensopivuus
 
-## Testitapaus ID : TC001
+## Testitapaus ID : TC002
 
   * Testitapauksen suunnittelija: Sebastian
 
