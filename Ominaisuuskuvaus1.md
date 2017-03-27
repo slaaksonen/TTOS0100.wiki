@@ -38,8 +38,10 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 | Testi  | Testin lähde  | Kuka vastaa  |
 |:-: | :-:|:-:|
-| [Testitapaus 1](Usecase1)  | Use Case 1  |  |
-| [Testitapaus 2](Usecase2)  | Use Case 2  |  |  
+| [Sisäänkirjautuminen](Testitapaus4) | [Arviointisivusto](Ominaisuuskuvaus 1| |
+| [Kirjautuminen ulos](Testitapaus5) | [Arviointisivusto](Ominaisuuskuvaus 1| |
+| [Kielen vaihtaminen](Testitapaus1) | [Arviointisivusto](Ominaisuuskuvaus 1)| |
+| [Eri selainten yhteensopivuus](Testitapaus2) | [Arviointisivstuo](Ominaisuuskuvaus 1)| |
 
 
 
