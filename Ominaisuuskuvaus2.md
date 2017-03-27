@@ -36,9 +36,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 | Testi  | Testin lähde  | Kuka vastaa  |
 |:-: | :-:|:-:|
-| [Testitapaus 1](Usecase1)  | Use Case 1  |  |
-| [Testitapaus 2](Usecase2)  | Use Case 2  |  |  
-
+| [Kielen vaihtaminen](Testitapaus1) | [Kielen vaihtaminen](Ominaisuuskuvaus2)| |
 
 
 ###  Aikataulu
