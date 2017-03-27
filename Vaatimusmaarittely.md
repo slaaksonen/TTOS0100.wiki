@@ -170,7 +170,7 @@ Työnantaja:
 | :-: | :-: | :-: |
 | [Kielen vaihtaminen](Testitapaus1) | Ominaisuuskuvaus 3| |
 | [Eri selainten yhteensopivuus](Testitapaus2) | Ominaisuuskuvaus 1| |
-| [Testitapaus3](Testitapaus3) | Use Case 1| |
+| [Oikean keskiarvon laskeminen](Testitapaus3) | Ominaisuuskuvaus 3| |
 | [Testitapaus4](Testitapaus4) | Use Case 1| |
 | [Testitapaus5](Testitapaus5) | Use Case 1| |
 
