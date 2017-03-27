@@ -99,7 +99,7 @@ Työnantaja:
 
 ## Touchpoint
 
-![](http://i.imgur.com/ex2xaIA.png)
+![](http://i.imgur.com/xcrorrn.png)
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
