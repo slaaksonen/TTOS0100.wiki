@@ -40,7 +40,6 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 |:-: | :-:|:-:|
 [Sisäänkirjautuminen](Testitapaus4) | [Arviointisivusto](Ominaisuuskuvaus1)| |
 [Kirjautuminen ulos](Testitapaus5) | [Arviointisivusto](Ominaisuuskuvaus1)| |
-[Kielen vaihtaminen](Testitapaus1) | [Arviointisivusto](Ominaisuuskuvaus1)| |
 [Eri selainten yhteensopivuus](Testitapaus2) | [Arviointisivusto](Ominaisuuskuvaus1)| |
 
 
