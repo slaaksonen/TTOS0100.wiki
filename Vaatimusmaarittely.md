@@ -168,8 +168,8 @@ Työnantaja:
 
 | Testi| Testin lähde| Kuka vastaa |
 | :-: | :-: | :-: |
-| [Kielen vaihtaminen](Testitapaus1) | Use Case 1| |
-| [Testitapaus2](Testitapaus2) | Use Case 1| |
+| [Kielen vaihtaminen](Testitapaus1) | Ominaisuuskuvaus 3| |
+| [Eri selainten yhteensopivuus](Testitapaus2) | Ominaisuuskuvaus 1| |
 | [Testitapaus3](Testitapaus3) | Use Case 1| |
 | [Testitapaus4](Testitapaus4) | Use Case 1| |
 | [Testitapaus5](Testitapaus5) | Use Case 1| |
