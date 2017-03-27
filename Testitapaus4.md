@@ -1,6 +1,6 @@
-# Lokalisaation vaihtaminen
+# Sisäänkirjautuminen
 
-## Testitapaus ID : TC001
+## Testitapaus ID : TC004
 
   * Testitapauksen suunnittelija: Sebastian
 
@@ -15,39 +15,38 @@ versio 0.1 - 16.3.2017 - Sebastian- testitapauksen luonti
 
 ## Testitapauksen kuvaus
 
-Vaihtuuko arviointisivuston kieli onnistuneesti, kun lokalisaatiota muutetaan.
+Testataan sivustolle kirjautuminen ja että se onnistuu
 
 ## Lähde testille
 
 Testi on suunniteltu seuraavan ominaisuuden ja sen vaatimuksen pohjalta:
 
-[Lokalisaatio](Ominaisuuskuvaus2)
+[Arviointisivusto](Ominaisuuskuvaus1)
 
-Vaatimus NREQ002 - Kielivaihtoehtoina suomi, englanti, ruotsi
+Vaatimus REQ004	Kirjautuminen JAMK:n tunnuksilla
 
 
 ## Alkutilanne (Pre-state):
 
-Sivustosta pitää olla myös englannin- sekä ruotsinkieliset versiot.
+Sivuston tulee olla käytössä
 
 ## Testiaskeleet (Test Steps)
 
 | Askel | Mitä tehdään | Odotettu tulos
 |:-:|:-:|:-:|
 |1.|Kirjaudutaan arviointisivustolle|Kirjaudutaan sivustolle
-|2.|Vaihdetaan kieliasetusta: SWE|Sivuston kaikki materiaali on nyt ruotsiksi
-|3.|Vaihdetaan kieliasetusta: ENG|Sivuston kaikki materiaali on nyt englanniksi
-|4.|Vaihdetaan kieliasetusta: FIN|Sivuston kaikki materiaali on nyt suomeksi
+|2.| Kirjautuminen onnistuu | Kirjautuminen onnistuu
+|3.| Kirjaudu ulos | Uloskirjautuminen onnistuu
+|4.| Toisto 1-10krt | 
 
 ## Huomioitava testin aikana
 
-Skandinaavisen merkistön tulee toimia oikein selaimesta/koneesta/käyttöjärjestelmästä riippumatta.
-Testin lopputilanne (End-State)
+Testattavien tunnuksien tulee olla JAMK:n tunnukset
 
-Kieli muuttuu valinnan mukaan.
+
 
 ## Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-PASS: Kaikki materiaali ja tekstit ovat halutulla kielellä.
+PASS: Sisäänkirjautuminen onnistuu
 
-FAIL: Osa materiaalista tai teksteistä on eri kielellä.
+FAIL: Kirjaantumisessa tulee ongelmia
