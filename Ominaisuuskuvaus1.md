@@ -38,8 +38,8 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 | Testi  | Testin lähde  | Kuka vastaa  |
 |:-: | :-:|:-:|
-| [Sisäänkirjautuminen](Testitapaus4) | [Arviointisivusto](Ominaisuuskuvaus 1| |
-| [Kirjautuminen ulos](Testitapaus5) | [Arviointisivusto](Ominaisuuskuvaus 1| |
+| [Sisäänkirjautuminen](Testitapaus4) | [Arviointisivusto](Ominaisuuskuvaus 1)| |
+| [Kirjautuminen ulos](Testitapaus5) | [Arviointisivusto](Ominaisuuskuvaus 1)| |
 | [Kielen vaihtaminen](Testitapaus1) | [Arviointisivusto](Ominaisuuskuvaus 1)| |
 | [Eri selainten yhteensopivuus](Testitapaus2) | [Arviointisivstuo](Ominaisuuskuvaus 1)| |
 
