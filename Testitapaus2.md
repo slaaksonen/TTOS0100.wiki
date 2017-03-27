@@ -1,4 +1,4 @@
-# Lokalisaation vaihtaminen
+# Eri selainten yhteensopivuus
 
 ## Testitapaus ID : TC001
 
@@ -10,44 +10,50 @@ Luontipvm : 23.03.2017
 
 ## Päivityshistoria
 
-versio 0.1 - 16.3.2017 - Sebastian- testitapauksen luonti
+versio 0.1 - 27.3.2017 - Sebastian- testitapauksen luonti
 
 
 ## Testitapauksen kuvaus
 
-Vaihtuuko arviointisivuston kieli onnistuneesti, kun lokalisaatiota muutetaan.
+Tarkoituksena on testata eri selaimien yhteensopivuus raportointisovelluksen kanssa
+
+Yleisiä selaimia on:
+
+* Internet Explorer
+* Opera
+* Chrome
+* Firefox
+* Safari
 
 ## Lähde testille
 
 Testi on suunniteltu seuraavan ominaisuuden ja sen vaatimuksen pohjalta:
 
-[Lokalisaatio](Ominaisuuskuvaus2)
+[Arviointisivusto](Ominaisuuskuvaus1)
 
-Vaatimus NREQ002 - Kielivaihtoehtoina suomi, englanti, ruotsi
+Vaatimus NREQ001	Yleisten selaimien yhteensopivuus
 
 
 ## Alkutilanne (Pre-state):
 
-Sivustosta pitää olla myös englannin- sekä ruotsinkieliset versiot.
+Sivuston tulee olla valmiina ja sen toiminnallisuus tulee olla testattu
 
 ## Testiaskeleet (Test Steps)
 
 | Askel | Mitä tehdään | Odotettu tulos
 |:-:|:-:|:-:|
-|1.|Kirjaudutaan arviointisivustolle|Kirjaudutaan sivustolle
-|2.|Vaihdetaan kieliasetusta: SWE|Sivuston kaikki materiaali on nyt ruotsiksi
-|3.|Vaihdetaan kieliasetusta: ENG|Sivuston kaikki materiaali on nyt englanniksi
-|4.|Vaihdetaan kieliasetusta: FIN|Sivuston kaikki materiaali on nyt suomeksi
+|1.| Siirrytään halutulla selaimella sivustolle |Sivusto toimii
+|2.| Kirjaudutaan sivulle | Kirjautuminen onnistuu
+|3.| Ulkonäön toimivuuden testaus | Ulkonäkö on halutun näköinen
+|4.| Sivuston skaalattavuus | Skaalaus toimii
+|5.| Kirjaudutaan ulos | Kirjautuminen onnistuu
 
 ## Huomioitava testin aikana
 
-Skandinaavisen merkistön tulee toimia oikein selaimesta/koneesta/käyttöjärjestelmästä riippumatta.
-Testin lopputilanne (End-State)
-
-Kieli muuttuu valinnan mukaan.
+Testi on mahdollista suorittaa kaikilla selaimilla ja myös selaimien mobiisisivustojen tulee toimia
 
 ## Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-PASS: Kaikki materiaali ja tekstit ovat halutulla kielellä.
+PASS: Kaikkien selaimien toiminta on samanlaista
 
-FAIL: Osa materiaalista tai teksteistä on eri kielellä.
+FAIL: Sivusto ei toimi kaikilla samanlailla
