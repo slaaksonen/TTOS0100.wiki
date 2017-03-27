@@ -172,7 +172,7 @@ Työnantaja:
 | [Eri selainten yhteensopivuus](Testitapaus2) | [Arviointisivstuo](Ominaisuuskuvaus 1)| |
 | [Oikean keskiarvon laskeminen](Testitapaus3) | [Keskiarvon laskeminen](Ominaisuuskuvaus 3)| |
 | [Sisäänkirjautuminen](Testitapaus4) | [Arviointisivusto](Ominaisuuskuvaus 1| |
-| [Testitapaus5](Testitapaus5) | Use Case 1| |
+| [Kirjautuminen ulos](Testitapaus5) | [Arviointisivusto](Ominaisuuskuvaus 1| |
 
 
 
