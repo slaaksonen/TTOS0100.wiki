@@ -8,6 +8,7 @@
 * [Sidosryhmäkuva](Vaatimusmaarittely#sidosryhm%C3%A4kuva-stakeholder-map)
 * [Asiakaspolku](Vaatimusmaarittely#asiakaspolku-customer-journey)
 * [Yleinen käyttötapaus](Vaatimusmaarittely#yleiset-k%C3%A4ytt%C3%B6tapaukset-general-use-cases)
+* [Touchpoint](Vaatimusmaarittely#Touchpoint)
 * [Yleiset toiminnalliset vaatimukset](Vaatimusmaarittely#palveluun-liittyv%C3%A4t-toiminnalliset-vaatimukset-functional-requirements)
 * [Yleiset ei-toiminnalliset vaatimukset](Vaatimusmaarittely#palveluun-liittyv%C3%A4t-ei-toiminnalliset-vaatimukset-non-functional-requirements)
 * [Palvelu MockUp](Vaatimusmaarittely#palvelu-mockup-prototyyppi)
@@ -95,6 +96,10 @@ Työnantaja:
 [Opinnäytetyön luominen](Usecase1)
 
 [Opinnäytetyön itsearviointi](Usecase2)
+
+## Touchpoint
+
+![](http://i.imgur.com/ex2xaIA.png)
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
