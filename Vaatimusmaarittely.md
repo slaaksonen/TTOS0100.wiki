@@ -168,7 +168,7 @@ Työnantaja:
 
 | Testi| Testin lähde| Kuka vastaa |
 | :-: | :-: | :-: |
-| [Kielen vaihtaminen](Testitapaus1) | [Arviointisivusto](Ominaisuuskuvaus1)| |
+| [Kielen vaihtaminen](Testitapaus1) | [Kielen valinta](Ominaisuuskuvaus2)| |
 | [Eri selainten yhteensopivuus](Testitapaus2) | [Arviointisivusto](Ominaisuuskuvaus1)| |
 | [Oikean keskiarvon laskeminen](Testitapaus3) | [Keskiarvon laskeminen](Ominaisuuskuvaus3)| |
 | [Sisäänkirjautuminen](Testitapaus4) | [Arviointisivusto](Ominaisuuskuvaus1)| |
